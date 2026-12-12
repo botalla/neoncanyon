@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Build & export artifacts
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Reference concept image (not bundled in game)
+Gemini_Generated_Image_*.jpeg
+Gemini_Generated_Image_*.jpeg.import
+*.tmp
